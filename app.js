@@ -15,6 +15,6 @@ import dotenv from 'dotenv';
 
 
     // iniciar el puerto
-    app.listen(PUERTO,()=>{
-        console.log( " El puerto fue inicializado " + PUERTO )
+    app.listen(3000,()=>{
+        console.log( " El puerto fue inicializado " + 3000 )
     })
